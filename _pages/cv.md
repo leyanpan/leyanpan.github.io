@@ -9,9 +9,7 @@ redirect_from:
 
 # Leyan Pan
 
-**Phone:** +1 (470) 439-8014
 **Email:** [leyanpan@gatech.edu](mailto:leyanpan@gatech.edu)
-**Address:** 6217 Providence Club Drive, Atlanta GA
 **GitHub:** [github.com/leyanpan](https://github.com/leyanpan)
 
 ## ACADEMIC INTEREST
